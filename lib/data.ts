@@ -16,6 +16,12 @@ export type ProjectLink = {
   primary?: boolean;
 };
 
+export type ProjectImage = {
+  src: string;
+  alt: string;
+  label: string;
+};
+
 export type Project = {
   slug: string;
   name: string;
@@ -30,6 +36,7 @@ export type Project = {
   highlights: string[];
   accent: Accent;
   icon: ProjectIcon;
+  image?: ProjectImage;
   featured: boolean;
   links: ProjectLink[];
 };
@@ -37,7 +44,9 @@ export type Project = {
 export const stats = [
   { value: "2+", label: "años de experiencia" },
   { value: "60+", label: "repositorios públicos" },
-  { value: "Top 30", label: "Huawei LatAm 2024" },
+  { value: "Top 30", label: "Huawei Developer Competition · LatAm" },
+  { value: "Top 30", label: "Huawei Seeds for the Future · Perú" },
+  { value: "Becado", label: "Beca Permanencia" },
   { value: "2.º", label: "lugar Hack Aru 2025" },
 ] as const;
 
@@ -99,7 +108,7 @@ export const experience: Experience[] = [
     period: "Ene 2024 — Dic 2024",
     location: "Puno, Perú",
     description:
-      "Lideré el desarrollo de Perdido, una app Android para reportar mascotas, objetos y personas perdidas. Comunidad, notificaciones geolocalizadas, chat y filtros avanzados. Top 30 en Huawei Developer Competition LatAm.",
+      "Lideré el desarrollo de Perdido, una app Android para reportar mascotas, objetos y personas perdidas. Comunidad, notificaciones geolocalizadas, chat y filtros avanzados. Top 30 de mejores proyectos en la Huawei Developer Competition a nivel LatAm.",
     tags: ["Android", "Firebase", "Geolocalización", "Liderazgo"],
     href: siteConfig.links.perdido,
   },
@@ -109,8 +118,9 @@ export const experience: Experience[] = [
     period: "Sep 2024 — Dic 2024",
     location: "Puno, Perú",
     description:
-      "Creación de nuevos sistemas web para el gobierno regional y mantenimiento de plataformas que ya se encontraban en funcionamiento.",
-    tags: ["Sistemas web", "Sector público", "Mantenimiento"],
+      "Desarrollo de MARI, el sistema de papeletas de salida del Gobierno Regional de Puno, con firmas digitales para virtualizar el trámite. También creé otros sistemas web y mantuve plataformas en producción.",
+    tags: ["Sistemas web", "Sector público", "Firma digital", "Mantenimiento"],
+    href: siteConfig.links.regionPunoMari,
   },
   {
     role: "Practicante de Desarrollo de Software",
@@ -148,9 +158,16 @@ export const projects: Project[] = [
     ],
     accent: "teal",
     icon: "store",
+    image: {
+      src: "/proyectos/en-camino.jpg",
+      alt: "Captura referencial del catálogo de En Camino",
+      label: "Vista referencial · encamino.lat",
+    },
     featured: true,
     links: [
       { label: "Visitar En Camino", href: siteConfig.links.encamino, primary: true },
+      { label: "TikTok de En Camino", href: siteConfig.links.encaminoTiktok },
+      { label: "Ver video en TikTok", href: siteConfig.links.tiktokVideo },
     ],
   },
   {
@@ -162,7 +179,7 @@ export const projects: Project[] = [
     description: [
       "Perdido es una aplicación Android que ayuda a recuperar mascotas, objetos y personas perdidas. Los usuarios publican reportes con fotos, descripción y ubicación aproximada, y la comunidad puede buscar por tipo, zona y fecha.",
       "La app integra chat directo para coordinar la recuperación, filtros avanzados y notificaciones geolocalizadas para avisar a personas que podrían ayudar. La idea nació en Puno con una comunidad solidaria como centro.",
-      "Lideré el proyecto durante 2024 y lo presentamos en la Huawei Developer Competition, donde alcanzamos el Top 30 a nivel de Latinoamérica.",
+      "Lideré el proyecto durante 2024 y lo presentamos en la Huawei Developer Competition, donde alcanzamos el Top 30 de mejores proyectos a nivel de Latinoamérica.",
     ],
     period: "2024",
     role: "Líder de proyecto",
@@ -177,12 +194,21 @@ export const projects: Project[] = [
     ],
     accent: "amber",
     icon: "paw",
+    image: {
+      src: "/proyectos/perdido.jpg",
+      alt: "Captura referencial de Perdido en Google Play",
+      label: "Vista referencial · Google Play",
+    },
     featured: true,
     links: [
       {
         label: "Descargar en Google Play",
         href: siteConfig.links.perdido,
         primary: true,
+      },
+      {
+        label: "TikTok de Perdido",
+        href: siteConfig.links.perdidoTiktok,
       },
       {
         label: "Ver tienda en En Camino",
@@ -198,7 +224,7 @@ export const projects: Project[] = [
       "Web con minijuegos para que niños aprendan aimara y se acerquen a su cultura. Segundo lugar en Hack Aru 2025.",
     description: [
       "Wawa Aru es una web con una serie de minijuegos diseñados para que niños aprendan aimara. El proyecto fue creado durante Hack Aru, la primera hackathon realizada en Puno, con la misión de revitalizar una lengua originaria que se usa cada vez menos.",
-      "Con mi equipo trabajamos durante 48 horas después de varios días de bootcamps sobre diseño de producto, contexto cultural y educación en aimara. El resultado combina juego y aprendizaje para que el idioma también se entienda como una forma de ver el mundo.",
+      "Con mi equipo trabajamos durante 48 horas después de varios días de bootcamps sobre diseño de producto, pertinencia cultural y educación en aimara. El resultado combina juego y aprendizaje para que el idioma también se entienda como una forma de ver el mundo.",
       "El proyecto obtuvo el segundo lugar entre las soluciones presentadas. La experiencia reforzó mi interés por la tecnología, la cultura y el impacto social.",
     ],
     period: "2025",
@@ -214,10 +240,15 @@ export const projects: Project[] = [
     ],
     accent: "violet",
     icon: "language",
+    image: {
+      src: "/proyectos/wawa-aru.jpg",
+      alt: "Equipo de Wawa Aru en Hack Aru 2025",
+      label: "Hack Aru 2025",
+    },
     featured: true,
     links: [
       {
-        label: "Leer sobre Hack Aru",
+        label: "Ver publicación en LinkedIn",
         href: siteConfig.links.wawaAru,
         primary: true,
       },
@@ -225,28 +256,41 @@ export const projects: Project[] = [
   },
   {
     slug: "gobierno-regional-puno",
-    name: "Sistemas para el Gobierno Regional de Puno",
-    tagline: "Plataformas web para la gestión pública",
+    name: "MARI · Sistema de papeletas",
+    tagline: "Papeletas de salida con firma digital",
     summary:
-      "Desarrollo de nuevos sistemas web y mantenimiento de plataformas para el Gobierno Regional de Puno.",
+      "Sistema web de papeletas de salida para trabajadores del Gobierno Regional de Puno, con firmas digitales para virtualizar el trámite.",
     description: [
-      "Durante mi práctica en el área de desarrollo de software del Gobierno Regional de Puno creé nuevos sistemas web para la institución y realicé mantenimiento y mejoras a plataformas que ya estaban en funcionamiento.",
-      "El trabajo me permitió conocer de cerca las necesidades de una entidad pública, la importancia de la estabilidad de los sistemas y el valor de documentar y cuidar el software que ya está en producción.",
+      "MARI es el sistema de papeletas del Gobierno Regional de Puno. Las papeletas son boletas de salida que los trabajadores usan para dejar la oficina en horas de trabajo y sustentar las acciones que van a realizar.",
+      "En su primera versión —la que se desarrolló mientras estuve en la institución— el sistema permitía registrar y gestionar esas papeletas con firmas digitales, de modo que todo el trámite pudiera realizarse de forma virtual.",
+      "También creé y mantuve otros sistemas web para el gobierno regional, cuidando la estabilidad de plataformas que ya estaban en producción.",
     ],
     period: "Sep — Dic 2024",
     role: "Practicante de desarrollo",
-    status: "Sector público",
-    categories: ["Sistemas web", "Sector público"],
-    stack: ["Sistemas web", "Mantenimiento", "Gestión pública"],
+    status: "Sistema en producción",
+    categories: ["Sistemas web", "Sector público", "Firma digital"],
+    stack: ["Sistemas web", "Firma digital", "Gestión pública", "Papeletas"],
     highlights: [
-      "Nuevos sistemas web a medida",
-      "Mantenimiento de plataformas existentes",
-      "Trabajo dentro de una entidad pública",
+      "Papeletas de salida 100% virtuales",
+      "Firma digital para validar cada trámite",
+      "Registro y seguimiento de solicitudes",
+      "Sistema desplegado para el sector público",
     ],
     accent: "sky",
     icon: "building",
+    image: {
+      src: "/proyectos/mari.jpg",
+      alt: "Captura referencial del sistema MARI del Gobierno Regional de Puno",
+      label: "Vista referencial · sistemas.regionpuno.gob.pe",
+    },
     featured: false,
-    links: [],
+    links: [
+      {
+        label: "Ver sistema MARI",
+        href: siteConfig.links.regionPunoMari,
+        primary: true,
+      },
+    ],
   },
   {
     slug: "anuncios-unap",
@@ -270,39 +314,13 @@ export const projects: Project[] = [
     ],
     accent: "rose",
     icon: "megaphone",
+    image: {
+      src: "/proyectos/anuncios-unap.jpg",
+      alt: "Portal referencial de la Universidad Nacional del Altiplano",
+      label: "Vista referencial · portal.unap.edu.pe",
+    },
     featured: false,
     links: [],
-  },
-  {
-    slug: "psm",
-    name: "PSM",
-    tagline: "Juego educativo de operaciones matemáticas",
-    summary:
-      "Juego open source que ayuda a niños de primaria a practicar tres operaciones aritméticas.",
-    description: [
-      "PSM es un juego educativo publicado en GitHub que ayuda a niños de primaria a mejorar sus habilidades con tres operaciones aritméticas. Fue uno de mis primeros proyectos y sigue disponible como parte de mi trabajo open source.",
-      "El repositorio forma parte de los más de 60 proyectos públicos que mantengo en GitHub, donde también comparto experimentos con TypeScript, PHP y herramientas para consultar información pública.",
-    ],
-    period: "Open source",
-    role: "Desarrollador",
-    status: "Proyecto open source",
-    categories: ["Open source", "Educación", "Juego"],
-    stack: ["JavaScript", "Educación", "Open source"],
-    highlights: [
-      "Juego para practicar operaciones",
-      "Pensado para niños de primaria",
-      "Código abierto en GitHub",
-    ],
-    accent: "lime",
-    icon: "game",
-    featured: false,
-    links: [
-      {
-        label: "Ver repositorio en GitHub",
-        href: "https://github.com/GermanUNAP/---PSM---",
-        primary: true,
-      },
-    ],
   },
 ];
 
@@ -371,7 +389,7 @@ export const education: Education[] = [
     period: "2024",
     location: "Programa regional",
     description:
-      "Seleccionado como parte de la generación 2024 del programa Seeds for the Future de Huawei.",
+      "Seleccionado entre los Top 30 del programa Seeds for the Future en Perú, como parte de la generación 2024 de Huawei.",
   },
 ];
 
@@ -405,6 +423,7 @@ export const languages = [
   { name: "Español", level: "Nativo" },
   { name: "Quechua", level: "Básico" },
   { name: "Inglés", level: "B1" },
+  { name: "Portugués", level: "Básico" },
 ] as const;
 
 export const featuredProjects = projects.filter((project) => project.featured);

@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import { projects } from "@/lib/data";
 import { siteConfig } from "@/lib/site";
-import { ArrowUpRight, Github, Linkedin, Mail, MapPin } from "./icons";
+import { ArrowUpRight, Github, Linkedin, Mail, MapPin, Youtube } from "./icons";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -40,6 +40,14 @@ export function Footer() {
               aria-label="GitHub de German Chura"
             >
               <Github aria-hidden="true" />
+            </a>
+            <a
+              href={siteConfig.links.youtube}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="YouTube de German Chura"
+            >
+              <Youtube aria-hidden="true" />
             </a>
             <a href={`mailto:${siteConfig.email}`} aria-label="Enviar correo a German Chura">
               <Mail aria-hidden="true" />

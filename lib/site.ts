@@ -12,9 +12,17 @@ export const siteConfig = {
   links: {
     linkedin: "https://pe.linkedin.com/in/german-chura",
     github: "https://github.com/GermanUNAP",
+    youtube:
+      "https://www.youtube.com/@germanoliverchuracondori4565/featured",
+    tiktok: "https://www.tiktok.com/@germ4n_chura",
     encamino: "https://encamino.lat",
+    encaminoTiktok: "https://www.tiktok.com/@encamino.lat",
+    tiktokVideo:
+      "https://www.tiktok.com/@germ4n_chura/video/7416513004524670213",
     perdido:
       "https://play.google.com/store/apps/details?id=com.perdidotech.perdido&hl=es_PE",
+    perdidoTiktok: "https://www.tiktok.com/@perdido_tech",
+    regionPunoMari: "https://sistemas.regionpuno.gob.pe/mari/",
     netsolutions:
       "https://www.linkedin.com/company/netsolutions-peru-sac",
     wawaAru:

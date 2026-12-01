@@ -132,7 +132,12 @@ const structuredData = {
         addressRegion: "Puno",
         addressCountry: "PE",
       },
-      sameAs: [siteConfig.links.linkedin, siteConfig.links.github],
+      sameAs: [
+        siteConfig.links.linkedin,
+        siteConfig.links.github,
+        siteConfig.links.youtube,
+        siteConfig.links.tiktok,
+      ],
       alumniOf: [
         {
           "@type": "CollegeOrUniversity",
@@ -161,7 +166,7 @@ const structuredData = {
         "Desarrollo web",
         "Desarrollo móvil",
       ],
-      knowsLanguage: ["es", "qu", "en"],
+      knowsLanguage: ["es", "qu", "en", "pt"],
     },
     {
       "@type": "WebSite",

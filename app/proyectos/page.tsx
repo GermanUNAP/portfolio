@@ -9,7 +9,7 @@ import { siteConfig } from "@/lib/site";
 
 const title = "Proyectos";
 const description =
-  "Proyectos de German Chura: En Camino, Perdido, Wawa Aru, sistemas para el Gobierno Regional de Puno, anuncios segmentados para la UNAP y proyectos open source.";
+  "Proyectos de German Chura: En Camino, Perdido, Wawa Aru, MARI para el Gobierno Regional de Puno y anuncios segmentados para la UNAP.";
 
 export const metadata: Metadata = {
   title,
@@ -76,7 +76,7 @@ export default function ProjectsPage() {
             as="h1"
             eyebrow="Portafolio"
             title="Proyectos con propósito"
-            description="Una selección de productos web y móviles en los que he trabajado: marketplaces, apps de impacto social, sistemas públicos y proyectos open source."
+            description="Una selección de productos web y móviles en los que he trabajado: marketplaces, apps de impacto social, sistemas públicos y plataformas institucionales."
             reveal={false}
           />
           <p className="page-hero-meta">

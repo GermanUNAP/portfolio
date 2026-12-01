@@ -19,7 +19,7 @@ import {
   Mail,
   MapPin,
   Quote,
-  Sparkles,
+  Youtube,
   skillIcons,
 } from "@/components/icons";
 import {
@@ -102,6 +102,15 @@ export default function HomePage() {
                 GitHub
               </a>
               <a
+                href={siteConfig.links.youtube}
+                target="_blank"
+                rel="noreferrer"
+                aria-label="YouTube de German Chura"
+              >
+                <Youtube aria-hidden="true" />
+                YouTube
+              </a>
+              <a
                 href={siteConfig.links.perdido}
                 target="_blank"
                 rel="noreferrer"
@@ -137,12 +146,16 @@ export default function HomePage() {
               <span className="floating-chip chip-next">Next.js</span>
               <span className="floating-chip chip-laravel">Laravel</span>
               <span className="floating-chip chip-nest">NestJS</span>
+              <span className="floating-chip chip-typescript">TypeScript</span>
+              <span className="floating-chip chip-node">Node.js</span>
+              <span className="floating-chip chip-firebase">Firebase</span>
+              <span className="floating-chip chip-react-native">React Native</span>
             </div>
             <div className="hero-note">
-              <Sparkles aria-hidden="true" />
+              <Code aria-hidden="true" />
               <div>
                 <strong>Producto + código</strong>
-                <span>De la idea al despliegue, sin perder el contexto.</span>
+                <span>De la idea al despliegue.</span>
               </div>
             </div>
           </div>
@@ -195,7 +208,7 @@ export default function HomePage() {
                 <span id="about-title">
                   Tecnología con propósito,
                   <br />
-                  producto con contexto.
+                  producto a medida.
                 </span>
               }
               description="Me muevo entre el producto y el código: entender el problema, diseñar una solución y construirla de punta a punta."
@@ -396,7 +409,7 @@ export default function HomePage() {
               </span>
               <div>
                 <h3>Idiomas</h3>
-                <p>Español nativo, quechua básico e inglés B1.</p>
+                <p>Español nativo, quechua básico, inglés B1 y portugués básico.</p>
               </div>
             </div>
             <ul className="languages-list">
@@ -481,11 +494,12 @@ export default function HomePage() {
                 ))}
               </ul>
               <div className="certifications-note">
-                <Sparkles aria-hidden="true" />
+                <GraduationCap aria-hidden="true" />
                 <p>
-                  También completé <strong>Seeds for the Future 2024</strong> de Huawei
-                  Latinoamérica y participé como organizador y ponente en talleres de
-                  programación lógica para niños con Code.org.
+                  También fui seleccionado entre los{" "}
+                  <strong>Top 30 de Seeds for the Future 2024</strong> de Huawei en Perú y
+                  participé como organizador y ponente en talleres de programación lógica
+                  para niños con Code.org.
                 </p>
               </div>
             </div>
@@ -530,6 +544,15 @@ export default function HomePage() {
                 >
                   <Github aria-hidden="true" />
                   GitHub
+                </a>
+                <a
+                  href={siteConfig.links.youtube}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="YouTube de German Chura"
+                >
+                  <Youtube aria-hidden="true" />
+                  YouTube
                 </a>
                 <span>
                   <MapPin aria-hidden="true" />

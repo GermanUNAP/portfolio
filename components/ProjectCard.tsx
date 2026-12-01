@@ -45,6 +45,16 @@ export function ProjectCard({
           </span>
         </div>
       </Link>
+      {project.links.length > 0 ? (
+        <div className="project-card-links" aria-label={`Enlaces de ${project.name}`}>
+          {project.links.map((link) => (
+            <a key={link.href} href={link.href} target="_blank" rel="noreferrer">
+              {link.label}
+              <ArrowUpRight aria-hidden="true" />
+            </a>
+          ))}
+        </div>
+      ) : null}
     </article>
   );
 }

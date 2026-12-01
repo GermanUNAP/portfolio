@@ -49,7 +49,7 @@ export function ScrollEffects() {
             revealObserver?.unobserve(entry.target);
           }
         },
-        { threshold: 0.16, rootMargin: "0px 0px -10% 0px" },
+        { threshold: 0.1, rootMargin: "0px 0px -6% 0px" },
       );
 
       reveals.forEach((element) => revealObserver?.observe(element));
