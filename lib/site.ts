@@ -4,7 +4,7 @@ export const siteConfig = {
   role: "Desarrollador Full Stack",
   location: "Puno, Perú",
   email: "gechurac@est.unap.edu.pe",
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://germanchura.dev").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://germanchura.vercel.app").replace(/\/$/, ""),
   description:
     "Portafolio de German Chura (German Oliver Chura Condori), desarrollador full stack en Puno, Perú. Experiencia en React, Next.js, Laravel, NestJS y React Native. Creador de la app Perdido y desarrollador en En Camino.",
   shortDescription:
