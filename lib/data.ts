@@ -175,11 +175,11 @@ export const projects: Project[] = [
     name: "Perdido",
     tagline: "App para reunir mascotas, objetos y personas perdidas",
     summary:
-      "Aplicación Android con comunidad, notificaciones geolocalizadas y chat para ayudar a recuperar lo que más importa.",
+      "Aplicación Android para recuperar mascotas, objetos y personas perdidas. Presentada en Emprendelaria Puno y Top 30 en la Huawei Developer Competition LatAm.",
     description: [
       "Perdido es una aplicación Android que ayuda a recuperar mascotas, objetos y personas perdidas. Los usuarios publican reportes con fotos, descripción y ubicación aproximada, y la comunidad puede buscar por tipo, zona y fecha.",
       "La app integra chat directo para coordinar la recuperación, filtros avanzados y notificaciones geolocalizadas para avisar a personas que podrían ayudar. La idea nació en Puno con una comunidad solidaria como centro.",
-      "Lideré el proyecto durante 2024 y lo presentamos en la Huawei Developer Competition, donde alcanzamos el Top 30 de mejores proyectos a nivel de Latinoamérica.",
+      "Lideré el proyecto durante 2024. Lo presentamos en Emprendelaria, la feria de emprendimiento de la ciudad de Puno, y con este proyecto alcanzamos el Top 30 de mejores proyectos en la Huawei Developer Competition a nivel de Latinoamérica.",
     ],
     period: "2024",
     role: "Líder de proyecto",
@@ -187,6 +187,7 @@ export const projects: Project[] = [
     categories: ["App móvil", "Comunidad", "Impacto social"],
     stack: ["Android", "Firebase", "Geolocalización", "Chat"],
     highlights: [
+      "Presentado en Emprendelaria Puno",
       "Reportes con fotos y ubicación",
       "Notificaciones geolocalizadas",
       "Chat integrado con la comunidad",
