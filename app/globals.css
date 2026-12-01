@@ -1042,6 +1042,7 @@ main[id] {
 .tech-marquee-track > span {
   display: inline-flex;
   align-items: center;
+  gap: 9px;
   color: var(--muted);
   font-family: var(--font-display);
   font-size: 12.5px;
@@ -1051,8 +1052,19 @@ main[id] {
   white-space: nowrap;
 }
 
+.tech-icon {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  flex: none;
+  background: currentColor;
+  -webkit-mask: var(--tech-icon) center / contain no-repeat;
+  mask: var(--tech-icon) center / contain no-repeat;
+  opacity: 0.9;
+}
+
 .tech-separator {
-  margin: 0 28px;
+  margin: 0 22px;
   color: rgba(var(--primary-soft-rgb), 0.55);
 }
 
@@ -3219,7 +3231,7 @@ html.reveal-ready [data-reveal="scale"].is-revealed {
 
 @keyframes marquee {
   to {
-    transform: translateX(-50%);
+    transform: translateX(-25%);
   }
 }
 

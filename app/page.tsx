@@ -35,17 +35,19 @@ import {
 import { siteConfig } from "@/lib/site";
 
 const techStack = [
-  "React",
-  "Next.js",
-  "TypeScript",
-  "Laravel",
-  "NestJS",
-  "Node.js",
-  "React Native",
-  "Firebase",
-  "SQL",
-  "Angular",
+  { name: "React", icon: "react" },
+  { name: "Next.js", icon: "nextdotjs" },
+  { name: "TypeScript", icon: "typescript" },
+  { name: "Laravel", icon: "laravel" },
+  { name: "NestJS", icon: "nestjs" },
+  { name: "Node.js", icon: "nodedotjs" },
+  { name: "React Native", icon: "react" },
+  { name: "Firebase", icon: "firebase" },
+  { name: "SQL", icon: "mysql" },
+  { name: "Angular", icon: "angular" },
 ];
+
+const marqueeItems = [...techStack, ...techStack, ...techStack, ...techStack];
 
 export default function HomePage() {
   return (
@@ -68,9 +70,10 @@ export default function HomePage() {
               Desarrollador Full Stack <span aria-hidden="true">·</span> Puno, Perú
             </p>
             <p className="hero-description">
-              Ingeniero de sistemas y desarrollador full stack. Construyo productos web
-              y móviles con React, Next.js, Laravel y NestJS, con foco en impacto social,
-              rendimiento y experiencias que la gente quiera usar.
+              Soy <strong>German Oliver Chura Condori</strong>, ingeniero de sistemas y
+              desarrollador full stack. Construyo productos web y móviles con React,
+              Next.js, Laravel y NestJS, con foco en impacto social, rendimiento y
+              experiencias que la gente quiera usar.
             </p>
             <div className="hero-actions">
               <Link className="button" href="#proyectos">
@@ -188,9 +191,17 @@ export default function HomePage() {
 
       <div className="tech-marquee" aria-label="Tecnologías principales">
         <div className="tech-marquee-track">
-          {[...techStack, ...techStack].map((tech, index) => (
-            <span key={`${tech}-${index}`} aria-hidden={index >= techStack.length}>
-              {tech}
+          {marqueeItems.map((tech, index) => (
+            <span
+              key={`${tech.name}-${index}`}
+              aria-hidden={index >= techStack.length ? true : undefined}
+            >
+              <span
+                className="tech-icon"
+                style={{ "--tech-icon": `url(/tech/${tech.icon}.svg)` } as CSSProperties}
+                aria-hidden="true"
+              />
+              {tech.name}
               <span className="tech-separator" aria-hidden="true">
                 /
               </span>

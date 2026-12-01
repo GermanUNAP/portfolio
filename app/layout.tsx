@@ -19,13 +19,16 @@ const sora = Sora({
   display: "swap",
 });
 
-const title = `${siteConfig.name} | ${siteConfig.role} en Puno, Perú`;
+const title = `${siteConfig.fullName} | ${siteConfig.role} en Puno, Perú`;
+
+const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
+const bingVerification = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default: title,
-    template: `%s | ${siteConfig.name}`,
+    template: `%s | ${siteConfig.fullName}`,
   },
   description: siteConfig.description,
   applicationName: siteConfig.name,
@@ -89,6 +92,10 @@ export const metadata: Metadata = {
     },
   },
   referrer: "origin-when-cross-origin",
+  verification: {
+    ...(googleVerification ? { google: googleVerification } : {}),
+    ...(bingVerification ? { other: { "msvalidate.01": bingVerification } } : {}),
+  },
   formatDetection: {
     email: false,
     address: false,
